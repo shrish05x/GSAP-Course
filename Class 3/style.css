@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body{
+    background: #111;
+}
+
+#string{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;    
+    align-items:center ;
+    
+    /* background: red; */
+
+}
+
+svg{
+    
+    justify-content: space-between;
+    align-items: center;
+}
+
+
